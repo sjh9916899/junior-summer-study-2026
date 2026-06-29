@@ -1,0 +1,9 @@
+{
+  "name": "向上成长计划",
+  "short_name": "初一预习",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#4969e8",
+  "description": "2026年初一暑假七科预习学习站"
+}
